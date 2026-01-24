@@ -4,15 +4,15 @@
 
 /* ===== Color Overrides ===== */
 :root {
-    /* Primary Colors - Dark Purple */
-    --primary-color: #4C1D95;    /* Deep purple primary */
-    --primary-dark: #3B0764;     /* Darker purple for hover states */
-    --primary-light: #7C3AED;    /* Lighter purple for accents */
-    --secondary-color: #1E1B4B;  /* Dark indigo as secondary */
+    /* Primary Colors - Dark Blue */
+    --primary-color: #1E3A5F;    /* Deep navy blue primary */
+    --primary-dark: #0F2744;     /* Darker navy for hover states */
+    --primary-light: #2E5A8B;    /* Lighter blue for accents */
+    --secondary-color: #1A365D;  /* Dark slate blue as secondary */
     --accent-color: #F59E0B;     /* Warm amber for accents */
 
     /* Keep other colors but update primary references */
-    --heading-color: #0F0A1A;    /* Very dark purple-black */
+    --heading-color: #0F172A;    /* Very dark blue-black */
     --text-color: #334155;       /* Slate for body text */
 }
 
@@ -130,7 +130,7 @@
 .division-icon {
     width: 80px;
     height: 80px;
-    background: rgba(76, 29, 149, 0.1);
+    background: rgba(30, 58, 95, 0.1);
     border-radius: 20px;
     display: flex;
     align-items: center;
@@ -282,7 +282,7 @@
     justify-content: center;
     font-weight: 700;
     font-size: 1.1rem;
-    box-shadow: 0 5px 15px rgba(76, 29, 149, 0.3);
+    box-shadow: 0 5px 15px rgba(30, 58, 95, 0.3);
 }
 
 .approach-card h3 {
@@ -411,7 +411,7 @@
 .partnership-icon {
     width: 70px;
     height: 70px;
-    background: rgba(76, 29, 149, 0.1);
+    background: rgba(30, 58, 95, 0.1);
     border-radius: 50%;
     display: flex;
     align-items: center;
@@ -450,7 +450,7 @@
 
 .skill-badge {
     display: inline-block;
-    background: rgba(76, 29, 149, 0.1);
+    background: rgba(30, 58, 95, 0.1);
     color: var(--primary-color);
     padding: 10px 20px;
     border-radius: 50px;
@@ -489,11 +489,11 @@
 .inquiry-type-btn:hover,
 .inquiry-type-btn.active {
     border-color: var(--primary-color);
-    background: rgba(76, 29, 149, 0.05);
+    background: rgba(30, 58, 95, 0.05);
 }
 
 .inquiry-type-btn.active {
-    box-shadow: 0 0 0 3px rgba(76, 29, 149, 0.2);
+    box-shadow: 0 0 0 3px rgba(30, 58, 95, 0.2);
 }
 
 .inquiry-type-btn i {
